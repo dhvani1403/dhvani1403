@@ -3,7 +3,7 @@
 # Hi, I'm Dhvani
 
 <a href="https://github.com/dhvani1403">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3200&pause=900&color=2E8B7A&center=true&vCenter=true&width=620&lines=Product+Data+Scientist+%40+SimPPL;Research+on+how+people+use+social+platforms;Building+responsible+AI+for+healthcare" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3200&pause=900&color=2E8B7A&center=true&vCenter=true&width=620&lines=Product+Data+Scientist+;Research+on+how+people+use+social+platforms;Building+responsible+AI+for+healthcare" alt="Typing intro" />
 </a>
 
 <p>
