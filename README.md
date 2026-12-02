@@ -20,7 +20,7 @@ I'm a data scientist who likes working close to the product. I take a messy ques
 - I work as a Product Data Scientist, building research-driven products on social data.
 - I studied Information Technology at DJSCE Mumbai (BTech, 2022–26).
 - I've presented my work to Google, Meta, Stanford Trust & Safety, Bluesky and Boston University. Products I've built have been piloted with CNN and public-sector teams in New York and Maryland, used across 40 countries and featured by Nieman Lab.
-- I'm open to research collaborations and to talking with people building startups.
+- I'm open to research collaborations and to talking to people building startups.
 
 ---
 
