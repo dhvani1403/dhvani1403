@@ -64,16 +64,59 @@ I'm a data scientist who likes working close to the product. I take a messy ques
 ### Tools I use
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,postgres,sklearn,pytorch,fastapi,react,nextjs,ts,tailwind,docker,aws,githubactions&perline=12" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=python,java,js,ts,postgres,redis,firebase,sklearn,pytorch,tensorflow,fastapi,flask,nodejs,react,nextjs,tailwind,docker,aws,gcp,githubactions,git&perline=11" alt="Tech stack" />
 </p>
-<p align="center">
-  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white" alt="Neo4j" />
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
-</p>
+
+<table>
+  <tr>
+    <td><b>AI and LLMs</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/RAG-1e5a52?style=flat-square" alt="RAG" />
+      <img src="https://img.shields.io/badge/Agentic_AI-1e5a52?style=flat-square" alt="Agentic AI" />
+      <img src="https://img.shields.io/badge/LLM_pipelines-1e5a52?style=flat-square" alt="LLM pipelines" />
+      <img src="https://img.shields.io/badge/Knowledge_graphs-1e5a52?style=flat-square" alt="Knowledge graphs" />
+      <img src="https://img.shields.io/badge/Hugging_Face_Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face Transformers" />
+      <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square" alt="OpenAI API" />
+      <img src="https://img.shields.io/badge/FAISS-1e5a52?style=flat-square" alt="FAISS" />
+      <img src="https://img.shields.io/badge/NLP-1e5a52?style=flat-square" alt="NLP" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" />
+      <img src="https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white" alt="Neo4j" />
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+      <img src="https://img.shields.io/badge/Amazon_Aurora-232F3E?style=flat-square" alt="Amazon Aurora" />
+      <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase" />
+      <img src="https://img.shields.io/badge/Parquet_data_lakes-50ABF1?style=flat-square&logo=apacheparquet&logoColor=white" alt="Parquet data lakes" />
+      <img src="https://img.shields.io/badge/SQL-336791?style=flat-square" alt="SQL" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Data science and ML</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
+      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+      <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" alt="SciPy" />
+      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+      <img src="https://img.shields.io/badge/PyMC-1e5a52?style=flat-square" alt="PyMC" />
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+      <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+      <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" alt="Keras" />
+      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+      <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Product</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Product_analytics-1e5a52?style=flat-square" alt="Product analytics" />
+      <img src="https://img.shields.io/badge/Market_and_competitive_analysis-1e5a52?style=flat-square" alt="Market and competitive analysis" />
+    </td>
+  </tr>
+</table>
 
 ---
 
