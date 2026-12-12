@@ -33,25 +33,31 @@ I'm a data scientist who likes working close to the product. I take a messy ques
       <p>Conformal prediction for a Hindi–English safety classifier, written from scratch. With one shared threshold, coverage fell to 86% on English fake news while Hindi hostile posts got 93%. Calibrating per language and class closed the gap to 0.1 points without making the prediction sets any bigger.</p>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/dhvani1403/Did-It-Work">Did It Work?</a></h4>
-      <p>Synthetic control written from first principles and checked on simulations and the Proposition 99 study. I used it on Italy's 2023 ChatGPT ban: views of the Italian Wikipedia article on ChatGPT fell 32% below the synthetic control while the ban held, then recovered once access returned.</p>
+      <h4><a href="https://github.com/dhvani1403/Lost-in-Forward">Lost in the Forward</a></h4>
+      <p>A controlled test of how vision-language models read forwarded images as each forward shrinks and recompresses them. I rendered 40 false claims in English and Hindi in six real-looking formats. Four models need Hindi letters 1.7–2.2× as large as English ones, and two stay confident while misreading about half the degraded Hindi images.</p>
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/dhvani1403/Did-It-Work">Did It Work?</a></h4>
+      <p>Synthetic control written from first principles and checked on simulations and the Proposition 99 study. I used it on Italy's 2023 ChatGPT ban: views of the Italian Wikipedia article on ChatGPT fell 32% below the synthetic control while the ban held, then recovered once access returned.</p>
+    </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/dhvani1403/TrialSafe">TrialMatch</a></h4>
       <p>An AI clinical-trial matcher. It reads ClinicalTrials.gov eligibility criteria, checks each rule against a patient's profile and ranks open studies with plain-language explanations. On 75 real patient cases (TREC 2021), NDCG@10 rose from 0.42 to 0.53 once the ranker learned from expert labels.</p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/dhvani1403/Clinical-Fairness-Audit">Hidden Unfairness in Clinical Risk Models</a></h4>
       <p>I replicate <i>fairness gerrymandering</i> (Kearns et al., 2018) and audit who clinical risk scores miss. Among adults with 3+ chronic conditions, the model flags 70% of White patients but only 56% of Hispanic patients.</p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/dhvani1403/VAE-From-Scratch">VAE from Scratch</a></h4>
       <p>A variational autoencoder in NumPy with every gradient derived by hand. My gradients match finite differences to within 2 × 10⁻⁸ and PyTorch to within 10⁻¹³ over 1,000 training steps, and the model reaches 99.75 nats per image on MNIST.</p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/dhvani1403/option-pricing-three-ways">Option Pricing Three Ways</a></h4>
       <p>European options priced with the Black–Scholes formula, Monte Carlo and a Crank–Nicolson PDE solver, each converging at the rate theory predicts. I then extract the implied volatility surface from real S&P 500 option prices.</p>
