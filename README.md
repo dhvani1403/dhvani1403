@@ -69,7 +69,8 @@ I'm a data scientist who likes working close to the product. I take a messy ques
 
 <p align="center">
   <b>Data science:</b> pandas · NumPy · SciPy · PyMC · Keras · Jupyter<br />
-  <b>AI and data:</b> RAG · agentic AI · LLM pipelines · knowledge graphs · NLP · Hugging Face · OpenAI API · FAISS · Neo4j · pgvector · Amazon Aurora
+  <b>AI and data:</b> RAG · agentic AI · LLM pipelines · knowledge graphs · NLP · Hugging Face · OpenAI API · FAISS · Neo4j · pgvector · Amazon Aurora<br />
+  <b>Methods:</b> causal inference (PSM, DiD, Bayesian time series) · synthetic control · conformal prediction · fairness auditing · computer vision
 </p>
 
 ---
