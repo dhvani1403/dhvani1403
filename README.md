@@ -29,9 +29,8 @@ I'm a data scientist who likes working close to the product. I take a messy ques
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/dhvani1403/Lost-in-Forward">Lost in the Forward</a></h4>
+      <h4><a href="https://github.com/dhvani1403/Lost-in-Forward">Lost in the Forward</a> · <a href="https://lost-in-forward.vercel.app">Live site ↗</a></h4>
       <p>A controlled test of how vision-language models read forwarded images as each forward shrinks and recompresses them. I rendered 40 false claims in English and Hindi in six real-looking formats. Four models need Hindi letters 1.7–2.2× as large as English ones, and two stay confident while misreading about half the degraded Hindi images.</p>
-      <p><a href="https://dhvani-shah.vercel.app/#/work/lost-in-the-forward">Read the case study on my website →</a></p>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/dhvani1403/Did-It-Work">Did It Work?</a></h4>
